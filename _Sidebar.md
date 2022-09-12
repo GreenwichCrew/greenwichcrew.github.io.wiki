@@ -18,8 +18,8 @@ Please specify following team details:
 
 ### Delivery Manager
 
-- [ ] Owns end-to-end delivery of the project
-- [ ] Owns project delivery plan
+- [x] Owns end-to-end delivery of the project
+- [x] Owns project delivery plan
 
 ### Software Architect
 
@@ -30,11 +30,11 @@ Please specify following team details:
 
 ### Product Owner
 
-- [ ] Works with customer to define product backlog in JIRA or related
-- [ ] Acts as a point of contact for the team for any business requirement clarifications
+- [x] Works with customer to define product backlog in JIRA or related
+- [x] Acts as a point of contact for the team for any business requirement clarifications
 
 ### Scrum Master
 
-- [ ] Facilitate scrum meetings
+- [x] Facilitate scrum meetings
 
 
