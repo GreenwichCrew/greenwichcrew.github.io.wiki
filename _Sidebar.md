@@ -8,10 +8,10 @@ Please specify following team details:
 | ------------------ | ------ | ------- |
 | Delivery Manager   | [Name] | [Email] |
 | Software Architect | [Name] | [Email] |
-| Product Owner      | [Name] | [Email] |
+| Product Owner      | [MICHAEL WIENEKE] | [mwieneke@greenwichwaterclub.com] |
 | Scrum Master       | [Name] | [Email] |
 | Developer          | [Name] | [Email] |
-| Developer          | [Name] | [Email] |
+| Developer          | [Carson Sernick] | [carson@carsonsernick.info] |
 | Tester             | [Name] | [Email] |
 
 ## Responsibilities
